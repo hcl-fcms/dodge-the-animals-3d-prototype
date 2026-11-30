@@ -1,0 +1,159 @@
+LOADED 請選難度及控制方式 []
+ACTIVE {
+  state: 'playing',
+  lane: 1,
+  level: 'easy',
+  input: 'keyboard',
+  score: 0,
+  motion: {
+    tracked: false,
+    calibrated: false,
+    progress: 0,
+    lane: 1,
+    steps: 0,
+    running: false,
+    reason: '請站入鏡頭，露出肩、髖及膝',
+    knees: false
+  },
+  calls: 110,
+  triangles: 6288,
+  geometries: 88,
+  time: 58.3,
+  x: 0,
+  y: 0,
+  active: true,
+  held: true,
+  activeObjs: 7
+}
+LEFT {
+  state: 'playing',
+  lane: 0,
+  level: 'easy',
+  input: 'keyboard',
+  score: 0,
+  motion: {
+    tracked: false,
+    calibrated: false,
+    progress: 0,
+    lane: 1,
+    steps: 0,
+    running: false,
+    reason: '請站入鏡頭，露出肩、髖及膝',
+    knees: false
+  },
+  calls: 107,
+  triangles: 6044,
+  geometries: 88,
+  time: 58,
+  x: -2.19,
+  y: 0.03,
+  active: true,
+  held: true,
+  activeObjs: 7
+}
+PAUSED {
+  state: 'paused',
+  lane: 0,
+  level: 'easy',
+  input: 'keyboard',
+  score: 0,
+  motion: {
+    tracked: false,
+    calibrated: false,
+    progress: 0,
+    lane: 1,
+    steps: 0,
+    running: false,
+    reason: '請站入鏡頭，露出肩、髖及膝',
+    knees: false
+  },
+  calls: 111,
+  triangles: 6208,
+  geometries: 88,
+  time: 57.6,
+  x: -2.14,
+  y: 0,
+  active: false,
+  held: false,
+  activeObjs: 7
+}
+RESUME {
+  state: 'playing',
+  lane: 0,
+  level: 'easy',
+  input: 'keyboard',
+  score: 0,
+  motion: {
+    tracked: false,
+    calibrated: false,
+    progress: 0,
+    lane: 1,
+    steps: 0,
+    running: false,
+    reason: '請站入鏡頭，露出肩、髖及膝',
+    knees: false
+  },
+  calls: 111,
+  triangles: 6208,
+  geometries: 88,
+  time: 57.6,
+  x: -2.2,
+  y: 0,
+  active: false,
+  held: false,
+  activeObjs: 7
+}
+CAMERA ERROR 找不到前置鏡頭，請使用觸控模式。
+TOUCH {
+  state: 'playing',
+  lane: 1,
+  level: 'easy',
+  input: 'keyboard',
+  score: 0,
+  motion: {
+    tracked: false,
+    calibrated: false,
+    progress: 0,
+    lane: 1,
+    steps: 0,
+    running: false,
+    reason: '請站入鏡頭，露出肩、髖及膝',
+    knees: false
+  },
+  calls: 106,
+  triangles: 6024,
+  geometries: 88,
+  time: 59.5,
+  x: 0,
+  y: 0.07,
+  active: true,
+  held: true,
+  activeObjs: 7
+}
+TOUCH RELEASE {
+  state: 'playing',
+  lane: 1,
+  level: 'easy',
+  input: 'keyboard',
+  score: 0,
+  motion: {
+    tracked: false,
+    calibrated: false,
+    progress: 0,
+    lane: 1,
+    steps: 0,
+    running: false,
+    reason: '請站入鏡頭，露出肩、髖及膝',
+    knees: false
+  },
+  calls: 106,
+  triangles: 6024,
+  geometries: 88,
+  time: 59.5,
+  x: 0,
+  y: 0,
+  active: false,
+  held: false,
+  activeObjs: 7
+}
+ERRORS []

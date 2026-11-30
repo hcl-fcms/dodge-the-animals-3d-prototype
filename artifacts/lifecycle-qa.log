@@ -1,0 +1,2 @@
+PASS first camera permission failure → Resume initializes round
+PASS STOP while camera permission pending prevents late activation

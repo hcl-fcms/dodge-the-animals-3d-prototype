@@ -1,0 +1,23 @@
+✔ late permission after mode switch cannot resurrect camera (1.608858ms)
+✔ late model after cancellation is disposed (4.360198ms)
+✔ stop releases model, stream and video (3.906641ms)
+✔ permission errors surface precise fallback (0.528773ms)
+✔ insecure origins do not request camera (0.232831ms)
+✔ model timeout disposes late detector (17.433151ms)
+✔ calibrates and steps with ankles out of frame (3.541087ms)
+✔ static body and lateral leaning cannot start running (2.390148ms)
+✔ same knee held up cannot produce repeated steps (0.820051ms)
+✔ tracking loss and stale frames stop progression (0.933616ms)
+✔ mirrored camera shifts player in same visible direction (0.495368ms)
+✔ missing torso does not pass calibration (0.237833ms)
+✔ new person after prolonged loss requires calibration (0.412567ms)
+✔ neutral knees between alternating lifts are required (0.768312ms)
+✔ brief torso dropout preserves calibration but stops running (0.465885ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 94.283089

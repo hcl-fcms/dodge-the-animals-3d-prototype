@@ -1,0 +1,57 @@
+CONSOLE INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+REAL MODEL + CAMERA {
+  state: 'playing',
+  lane: 1,
+  level: 'easy',
+  input: 'camera',
+  score: 0,
+  motion: {
+    tracked: true,
+    calibrated: true,
+    progress: 1,
+    lane: 1,
+    steps: 0,
+    running: false,
+    reason: '左右交替提膝／原地踏步',
+    knees: true
+  },
+  calls: 116,
+  triangles: 6872,
+  geometries: 85,
+  time: 60,
+  x: 0,
+  y: 0,
+  active: false,
+  held: false,
+  activeObjs: 7
+}
+LONG TRACKING LOSS RECOVERY PASS
+STOP CAMERA { state: 'paused', stream: null }
+CONSOLE INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+RESUMED CAMERA {
+  state: 'playing',
+  lane: 1,
+  level: 'easy',
+  input: 'camera',
+  score: 0,
+  motion: {
+    tracked: true,
+    calibrated: true,
+    progress: 1,
+    lane: 1,
+    steps: 0,
+    running: false,
+    reason: '左右交替提膝／原地踏步',
+    knees: true
+  },
+  calls: 116,
+  triangles: 6872,
+  geometries: 85,
+  time: 60,
+  x: 0,
+  y: 0,
+  active: false,
+  held: false,
+  activeObjs: 7
+}
+ERRORS []
